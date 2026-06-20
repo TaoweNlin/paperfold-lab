@@ -1,7 +1,26 @@
 {
-  "name": "origami-playground",
-  "private": true,
-  "version": "0.0.0",
+  "name": "paperfold-lab",
+  "version": "0.1.0",
+  "description": "A Three.js origami simulator with geometric folding, layer stacks, hinge adjustment, save slots, and replay.",
+  "license": "MIT",
+  "homepage": "https://taowenlin.github.io/paperfold-lab/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TaoweNlin/paperfold-lab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TaoweNlin/paperfold-lab/issues"
+  },
+  "keywords": [
+    "origami",
+    "paper-folding",
+    "threejs",
+    "react",
+    "typescript",
+    "vite",
+    "simulation",
+    "geometry"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
