@@ -1,0 +1,67 @@
+:root {
+  --app-bg: #f6f8fa;
+  --panel: #ffffff;
+  --panel-soft: #f4f8fb;
+  --hover: #edf5fa;
+  --border: #dfe7ee;
+  --text: #4c5a66;
+  --text-strong: #16212b;
+  --muted: #738190;
+  --sky: #42aaf4;
+  --sky-strong: #197cc4;
+  --mint: #7bdcb9;
+  --mint-strong: #22996f;
+  --coral: #ff766f;
+  --sunny: #ffd866;
+  --ui-font:
+    Inter, ui-rounded, 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei',
+    system-ui, sans-serif;
+  font-family:
+    Inter, ui-rounded, 'Nunito Sans', 'PingFang SC', 'Microsoft YaHei UI',
+    'Microsoft YaHei', system-ui, sans-serif;
+  color: var(--text);
+  background: var(--app-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--sky) 78%, white);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #0d1d2b;
+  background: color-mix(in srgb, var(--sunny) 58%, white);
+}
+
+@media (max-width: 980px) {
+  body {
+    overflow: auto;
+  }
+}
